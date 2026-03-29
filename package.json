@@ -1,0 +1,12 @@
+{
+  "name": "vocabuild",
+  "private": true,
+  "workspaces": ["packages/*"],
+  "scripts": {
+    "build": "tsc -b",
+    "clean": "rm -rf packages/shared/dist packages/api/dist packages/web/dist"
+  },
+  "devDependencies": {
+    "typescript": "^6.0.2"
+  }
+}

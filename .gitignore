@@ -1,0 +1,13 @@
+.DS_Store
+
+node_modules/
+packages/*/dist/
+
+
+.env
+.env.local
+*.log
+
+# Local-only: Cursor rules and project docs (solo dev)
+.cursor/
+docs/
